@@ -1,0 +1,15 @@
+# Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local configuration
+.env
+
+# Large files/Data
+*.pdf
