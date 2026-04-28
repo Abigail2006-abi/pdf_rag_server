@@ -14,10 +14,9 @@ A local RAG (Retrieval-Augmented Generation) system built with FastAPI and FAISS
 - Python 3.10+
 - [Ollama](https://ollama.com/) installed and running locally with `phi3` downloaded.
 
-## Setup Instructions
+## Quick Setup (using Makefile)
 
-1. Clone the repository:
+1. **Initialize and Install:**
    ```bash
-   git clone <your-repository-url>
-   cd pdf_rag_server
+   make setup
    ```
